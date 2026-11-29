@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import { getFastOfEsther2027 } from '../utils/getFastTimes';
 import { translations } from '../utils/translations';
-import { ManualCitySelector, SocialShareBar, HiddenBlueprintCard, ProudToBeJewishCard } from '../utils/CampaignWidgets';
+import { ManualCitySelector, SocialShareBar, HiddenBlueprintCard, ProudToBeJewishCard, WhyFastCard } from '../utils/CampaignWidgets';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -258,11 +258,13 @@ export default function FastOfEstherApp() {
      <ManualCitySelector onSelectTimes={setTimes} />
    </section>
 
-     <HiddenBlueprintCard />
+    <HiddenBlueprintCard />
 
    <ProudToBeJewishCard />
 
-      <SocialShareBar />
+   <WhyFastCard />
+
+   <SocialShareBar />
 
    {/* Social Share Bar */}
   
