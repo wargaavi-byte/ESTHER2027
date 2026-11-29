@@ -60,9 +60,9 @@ export function SocialShareBar() {
   const [copied, setCopied] = useState(false);
 
   const shareUrl = typeof window !== 'undefined' ? window.location.href : '';
-  const shareText = encodeURIComponent(
-    'Join me and 15 million Jewish voices worldwide on March 22, 2027 for Her Name Was Esther — fasting, remembrance, and solidarity:'
-  );
+const shareText = encodeURIComponent(
+  'Join me and millions of Jewish voices around the world on March 22, 2027 for Her Name Was Esther — fasting, remembrance, and solidarity:'
+);
 
   const copyLink = () => {
     navigator.clipboard.writeText(shareUrl);
