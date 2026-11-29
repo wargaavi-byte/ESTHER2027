@@ -412,4 +412,11 @@ export default function FastOfEstherApp() {
                   </span>
                 </div>
               </div>
-            ))}
+                        ))}
+          </div>
+        )}
+      </section>
+    </main>
+  );
+}
+
