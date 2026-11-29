@@ -372,10 +372,10 @@ const [formData, setFormData] = useState({
             </optgroup>
           </select>
         </div>
- {formData.country && (
+        {formData.country && (
           <div>
             <label className="block font-semibold text-indigo-950 mb-1">
-              City / Metropolitan Area
+              {t.cityLabel || 'City / Metropolitan Area'}
             </label>
             {CITIES_BY_COUNTRY[formData.country] ? (
               <select
@@ -384,7 +384,7 @@ const [formData, setFormData] = useState({
                 onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                 className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
               >
-                <option value="">-- Select Your City --</option>
+                <option value="">{t.citySelectPlaceholder || '-- Select Your City --'}</option>
                 {CITIES_BY_COUNTRY[formData.country].map((city) => (
                   <option key={city} value={city}>
                     {city}
@@ -394,7 +394,7 @@ const [formData, setFormData] = useState({
             ) : (
               <input
                 type="text"
-                placeholder="Enter your city"
+                placeholder={t.cityInputPlaceholder || 'Enter your city'}
                 value={formData.city}
                 onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                 className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
@@ -402,6 +402,7 @@ const [formData, setFormData] = useState({
             )}
           </div>
         )}
+
                    <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.durationLabel}</label>
           <select
