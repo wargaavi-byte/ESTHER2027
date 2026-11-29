@@ -5,7 +5,7 @@ import { createClient } from '@supabase/supabase-js';
 import { getFastOfEsther2027 } from '../utils/getFastTimes';
 import { translations } from '../utils/translations';
 import { ManualCitySelector, SocialShareBar, HiddenBlueprintCard, ProudToBeJewishCard, WhyFastCard, StrongerTogetherCard } from '../utils/CampaignWidgets';
-import { FEATURED_COUNTRIES, COUNTRIES } from '../utils/countries';
+import { FEATURED_COUNTRIES, COUNTRIES, CITIES_BY_COUNTRY } from '../utils/countries';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -19,10 +19,11 @@ export default function FastOfEstherApp() {
   const [count, setCount] = useState(0);
   const [recentVideos, setRecentVideos] = useState([]);
   const [times, setTimes] = useState(null);
- const [formData, setFormData] = useState({
+const [formData, setFormData] = useState({
   firstName: '',
   lastName: '',
   country: '',
+  city: '',
   fastDuration: translations.en.durationOptions,
 });
 
@@ -122,7 +123,39 @@ export default function FastOfEstherApp() {
      first_name: formData.firstName.trim(),
      last_name: formData.lastName.trim(),
      full_name: combinedName,
-     country: formData.country,
+const locationDisplay =
+         {formData.country && (
+          <div>
+            <label className="block font-semibold text-indigo-950 mb-1">
+              City / Metropolitan Area
+            </label>
+            {CITIES_BY_COUNTRY[formData.country] ? (
+              <select
+                required
+                value={formData.city}
+                onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+                className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
+              >
+                <option value="">-- Select Your City --</option>
+                {CITIES_BY_COUNTRY[formData.country].map((city) => (
+                  <option key={city} value={city}>
+                    {city}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <input
+                type="text"
+                placeholder="Enter your city"
+                value={formData.city}
+                onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+                className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
+              />
+            )}
+          </div>
+        )}
+
+
      fast_duration: formData.fastDuration,
      video_url: uploadedVideoUrl,
      language: lang,
