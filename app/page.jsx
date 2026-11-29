@@ -225,15 +225,6 @@ const [formData, setFormData] = useState({
             </div>
           </div>
 
-            {/* Progress Bar */}
-            <div className="w-full bg-indigo-950/80 h-3 rounded-full mt-4 overflow-hidden border border-white/10">
-              <div
-                className="bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 h-full rounded-full transition-all duration-700"
-                style={{ width: `${Math.min(100, Math.max(1.5, (count / 15000000) * 100))}%` }}
-              />
-            </div>
-          </div>
-
           {/* Quick Jump Button to Registration Form */}
           <div className="mt-7">
             <a
@@ -245,7 +236,6 @@ const [formData, setFormData] = useState({
           </div>
         </div>
       </header>
-
 
       {/* Warm Gold-Accented Dedication Card */}
       <section className="max-w-2xl mx-auto bg-white/90 backdrop-blur border-t-4 border-amber-400 rounded-2xl p-6 mb-8 shadow-md text-center">
