@@ -19,12 +19,13 @@ export async function getFastOfEsther2027(latitude, longitude, timezone) {
     });
   };
 
-  const startIso = times.alotHaShachar || times.sunrise;
-  const endIso = times.tzeit7083deg || times.tzeit85deg || times.sunset;
+const startFormatted = formatTime(startIso);
+const endFormatted = formatTime(endIso);
 
-  return {
-    fastStarts: formatTime(startIso),
-    fastEnds: formatTime(endIso),
-    locationName: data.location?.title || 'Your Location',
-  };
-}
+return {
+  fastStarts: startFormatted,
+  fastEnds: endFormatted,
+  starts: startFormatted,
+  ends: endFormatted,
+  locationName: data.location?.title || 'Your Location',
+};
