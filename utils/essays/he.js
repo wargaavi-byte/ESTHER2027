@@ -1,4 +1,3 @@
-```javascript
 export const essaysHe = {
   readMore: 'קראו את המאמר המלא ↓',
   showLess: 'הצג פחות ↑',
