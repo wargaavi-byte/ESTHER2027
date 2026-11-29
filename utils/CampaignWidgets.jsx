@@ -259,18 +259,26 @@ export function ProudToBeJewishCard() {
               </p>
             </div>
 
-            <div className="mt-4 p-4 rounded-xl bg-amber-50/80 border border-amber-300 text-indigo-950">
-The Bottom Line:
-The Torah doesn't ask you to check your brain at the door or fit into a rigid box. It reminds you that you come from a people of thinkers, survivors, and builders who have spent thousands of years trying to make the world a little bit better. That is a legacy worth claiming—on your own terms.
-</>
-)}
-<button
-type="button"
-onClick={() => setExpanded(!expanded)}
-className="px-5 py-2 rounded-full bg-amber-100 text-amber-950 border border-amber-300 text-sm font-bold hover:bg-amber-200 transition"
->
-{expanded ? 'Show Less ↑' : 'Read Full Essay ↓'}
+                       <div className="mt-4 p-4 rounded-xl bg-amber-50/80 border border-amber-300 text-indigo-950">
+              <div className="font-bold text-amber-950 mb-1">The Bottom Line:</div>
+              <p>
+                The Torah doesn&apos;t ask you to check your brain at the door or fit into a rigid box. It reminds you that you come from a people of thinkers, survivors, and builders who have spent thousands of years trying to make the world a little bit better. That is a legacy worth claiming—on your own terms.
+              </p>
+            </div>
+          </>
+        )}
+      </div>
 
-
-);
+      <div className="mt-5 text-center">
+        <button
+          type="button"
+          onClick={() => setExpanded(!expanded)}
+          className="px-5 py-2 rounded-full bg-amber-100 text-amber-950 border border-amber-300 text-sm font-bold hover:bg-amber-200 transition"
+        >
+          {expanded ? 'Show Less ↑' : 'Read Full Essay ↓'}
+        </button>
+      </div>
+    </section>
+  );
 }
+
