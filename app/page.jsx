@@ -257,14 +257,14 @@ const [formData, setFormData] = useState({
               </div>
             </div>
 
-            <div className="pt-4 sm:pt-0">
-              <div className="text-4xl sm:text-5xl font-black tracking-tight text-amber-300">
-                {totalHours.toLocaleString()}
-              </div>
-              <div className="text-xs sm:text-sm uppercase tracking-widest text-indigo-200 mt-2 font-semibold">
-                Total Hours Pledged
-              </div>
-            </div>
+         <div className="pt-4 sm:pt-0">
+           <div className="text-4xl sm:text-5xl font-black tracking-tight text-amber-300">
+             {totalHours.toLocaleString()}
+           </div>
+           <div className="text-xs sm:text-sm uppercase tracking-widest text-indigo-200 mt-2 font-semibold">
+             {t.hoursLabel || 'Total Hours Pledged'}
+           </div>
+         </div>
           </div>
 
           {/* Quick Jump Button to Registration Form */}
