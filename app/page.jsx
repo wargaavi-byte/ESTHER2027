@@ -302,7 +302,7 @@ const [formData, setFormData] = useState({
         ) : (
       <p className="text-sm text-amber-900">Select your city below to view your March 22, 2027 fast times:</p>
      )}
-     <ManualCitySelector onSelectTimes={setTimes} />
+<ManualCitySelector onSelectTimes={setTimes} lang={lang} />
    </section>
 
         <HiddenBlueprintCard lang={lang} />
@@ -313,7 +313,7 @@ const [formData, setFormData] = useState({
 
       <StrongerTogetherCard lang={lang} />
 
-   <SocialShareBar />
+<SocialShareBar lang={lang} />
    {/* Social Share Bar */}
   
       {/* Styled Registration & Video Form */}
