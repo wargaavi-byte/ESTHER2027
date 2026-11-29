@@ -215,15 +215,15 @@ const [formData, setFormData] = useState({
             {t.subtitle}
           </p>
 
-          {/* Live 15-Million Counter & Progress Bar */}
+                   {/* Live Voices Counter */}
           <div className="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 shadow-inner">
             <div className="text-4xl sm:text-5xl font-black tracking-tight text-amber-300">
               {count.toLocaleString()}
-              <span className="text-xl sm:text-2xl font-bold text-indigo-200"> / 15,000,000</span>
             </div>
             <div className="text-xs sm:text-sm uppercase tracking-widest text-indigo-200 mt-2 font-semibold">
               {t.counterLabel}
             </div>
+          </div>
 
             {/* Progress Bar */}
             <div className="w-full bg-indigo-950/80 h-3 rounded-full mt-4 overflow-hidden border border-white/10">
