@@ -334,16 +334,28 @@ export default function FastOfEstherApp() {
           </select>
         </div>
 
-        <div>
+                   <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.durationLabel}</label>
           <select
             value={formData.fastDuration}
             onChange={(e) => setFormData({ ...formData, fastDuration: e.target.value })}
             className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
           >
-            {t.durationOptions.map((opt) => (
-              <option key={opt} value={opt}>{opt}</option>
-            ))}
+            <optgroup label="Standard Options">
+              {t.durationOptions.map((opt) => (
+                <option key={opt} value={opt}>{opt}</option>
+              ))}
+            </optgroup>
+            <optgroup label="1-Hour Increments">
+              {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((hr) => {
+                const label = hr === 1 ? '1 Hour' : `${hr} Hours`;
+                return (
+                  <option key={label} value={label}>
+                    {label}
+                  </option>
+                );
+              })}
+            </optgroup>
           </select>
         </div>
 
