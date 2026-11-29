@@ -19,11 +19,13 @@ export default function FastOfEstherApp() {
   const [count, setCount] = useState(0);
   const [recentVideos, setRecentVideos] = useState([]);
   const [times, setTimes] = useState(null);
-  const [formData, setFormData] = useState({
-    fullName: '',
-    country: '',
-    fastDuration: translations.en.durationOptions[0],
-  });
+ const [formData, setFormData] = useState({
+  firstName: '',
+  lastName: '',
+  country: '',
+  fastDuration: translations.en.durationOptions,
+});
+
   const [videoFile, setVideoFile] = useState(null);
   const [status, setStatus] = useState({ loading: false, message: '', error: false });
 
@@ -113,24 +115,29 @@ export default function FastOfEstherApp() {
       uploadedVideoUrl = uploadData.path;
     }
 
-    const { error: dbError } = await supabase.from('participants').insert([
-      {
-        full_name: formData.fullName,
-        country: formData.country,
-        fast_duration: formData.fastDuration,
-        video_url: uploadedVideoUrl,
-        language: lang,
-      },
-    ]);
+ const combinedName = `${formData.firstName.trim()} ${formData.lastName.trim()}`;
 
-    if (dbError) {
-      setStatus({ loading: false, message: dbError.message, error: true });
-    } else {
-      setStatus({ loading: false, message: t.successMsg, error: false });
-      setFormData({ fullName: '', country: '', fastDuration: t.durationOptions[0] });
-      setVideoFile(null);
-      fetchDashboardData();
-    }
+ const { error: dbError } = await supabase.from('participants').insert([
+   {
+     first_name: formData.firstName.trim(),
+     last_name: formData.lastName.trim(),
+     full_name: combinedName,
+     country: formData.country,
+     fast_duration: formData.fastDuration,
+     video_url: uploadedVideoUrl,
+     language: lang,
+   },
+ ]);
+
+ if (dbError) {
+   setStatus({ loading: false, message: dbError.message, error: true });
+ } else {
+   setStatus({ loading: false, message: t.successMsg, error: false });
+   setFormData({ firstName: '', lastName: '', country: '', fastDuration: t.durationOptions });
+   setVideoFile(null);
+   fetchDashboardData();
+ }
+
   };
   return (
     <main dir={t.dir} className="max-w-4xl mx-auto p-6 font-sans">
@@ -271,16 +278,34 @@ export default function FastOfEstherApp() {
   
       {/* Styled Registration & Video Form */}
       <form onSubmit={handleSubmit} className="max-w-2xl mx-auto space-y-4 bg-white/95 p-7 border-t-4 border-indigo-600 rounded-2xl shadow-lg mb-14">
-        <div>
-          <label className="block font-semibold text-indigo-950 mb-1">{t.nameLabel}</label>
-          <input
-            type="text"
-            required
-            value={formData.fullName}
-            onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-            className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
-          />
-        </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+       <div>
+         <label className="block font-semibold text-indigo-950 mb-1">
+           {t.firstNameLabel || 'First Name'}
+         </label>
+         <input
+           type="text"
+           required
+           value={formData.firstName}
+           onChange={(e) => setFormData({ ...formData, firstName: e.target.value })}
+           className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
+         />
+       </div>
+
+       <div>
+         <label className="block font-semibold text-indigo-950 mb-1">
+           {t.lastNameLabel || 'Last Name'}
+         </label>
+         <input
+           type="text"
+           required
+           value={formData.lastName}
+           onChange={(e) => setFormData({ ...formData, lastName: e.target.value })}
+           className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
+         />
+       </div>
+     </div>
+
 
             <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.countryLabel}</label>
