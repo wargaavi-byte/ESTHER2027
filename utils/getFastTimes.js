@@ -29,3 +29,4 @@ return {
   ends: endFormatted,
   locationName: data.location?.title || 'Your Location',
 };
+}
