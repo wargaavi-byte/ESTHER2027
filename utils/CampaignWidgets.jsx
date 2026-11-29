@@ -3,6 +3,8 @@
 import { useState } from 'react';
 import { getFastOfEsther2027 } from './getFastTimes';
 import { getEssays } from './essays';
+import { getEssays } from './essays';
+import { translations } from './translations';
 
 const MAJOR_CITIES = [
   { name: 'Jerusalem, Israel', lat: 31.7683, lng: 35.2137, tz: 'Asia/Jerusalem' },
@@ -25,8 +27,9 @@ const MAJOR_CITIES = [
   { name: 'Melbourne, Australia', lat: -37.8136, lng: 144.9631, tz: 'Australia/Melbourne' },
 ];
 
-export function ManualCitySelector({ onSelectTimes }) {
+export function ManualCitySelector({ onSelectTimes, lang = 'en' }) {
   const [selectedCity, setSelectedCity] = useState('');
+  const t = translations[lang] || translations.en;
 
   const handleCityChange = async (e) => {
     const cityName = e.target.value;
@@ -45,7 +48,7 @@ export function ManualCitySelector({ onSelectTimes }) {
         onChange={handleCityChange}
         className="w-full sm:w-auto px-4 py-2 rounded-xl border border-amber-400 bg-white text-amber-950 text-sm font-medium shadow-sm outline-none"
       >
-        <option value="">🌍 Or select a city manually...</option>
+        <option value="">{t.manualCityPlaceholder || '🌍 Or select a city manually...'}</option>
         {MAJOR_CITIES.map((city) => (
           <option key={city.name} value={city.name}>
             {city.name}
@@ -56,13 +59,14 @@ export function ManualCitySelector({ onSelectTimes }) {
   );
 }
 
-export function SocialShareBar() {
+export function SocialShareBar({ lang = 'en' }) {
   const [copied, setCopied] = useState(false);
+  const t = translations[lang] || translations.en;
 
   const shareUrl = typeof window !== 'undefined' ? window.location.href : '';
-const shareText = encodeURIComponent(
-  'Join me and millions of Jewish voices around the world on March 22, 2027 for Her Name Was Esther — fasting, remembrance, and solidarity:'
-);
+  const shareText = encodeURIComponent(
+    `${t.title} — ${t.subtitle}`
+  );
 
   const copyLink = () => {
     navigator.clipboard.writeText(shareUrl);
@@ -73,7 +77,7 @@ const shareText = encodeURIComponent(
   return (
     <div className="max-w-2xl mx-auto bg-white/90 border border-indigo-200 rounded-2xl p-5 mb-8 shadow-sm text-center">
       <div className="text-sm font-bold uppercase tracking-wider text-indigo-900 mb-3">
-        📣 Invite Others Around the World to Join
+        {t.shareInviteTitle || '📣 Invite Others Around the World to Join'}
       </div>
       <div className="flex flex-wrap justify-center gap-2.5">
         <a
@@ -105,7 +109,7 @@ const shareText = encodeURIComponent(
           onClick={copyLink}
           className="px-4 py-2 rounded-full bg-indigo-100 text-indigo-900 border border-indigo-300 text-sm font-semibold hover:bg-indigo-200 transition"
         >
-          {copied ? '✅ Link Copied!' : '🔗 Copy Link'}
+          {copied ? (t.copiedBtn || '✅ Link Copied!') : (t.copyLinkBtn || '🔗 Copy Link')}
         </button>
       </div>
     </div>
