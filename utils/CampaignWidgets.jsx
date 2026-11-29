@@ -362,4 +362,97 @@ export function WhyFastCard() {
     </section>
   );
 }
+export function StrongerTogetherCard() {
+  const [expanded, setExpanded] = useState(false);
+
+  return (
+    <section className="max-w-2xl mx-auto bg-white/95 backdrop-blur border-t-4 border-rose-500 rounded-2xl p-6 sm:p-8 mb-8 shadow-md text-left">
+      <h2
+        style={{ fontFamily: 'var(--font-cinzel), serif' }}
+        className="text-2xl sm:text-3xl font-extrabold text-indigo-950 mb-4 text-center"
+      >
+        Stronger Together: A Torah Perspective on Jewish Unity (Achdus)
+      </h2>
+
+      <div className="space-y-4 text-gray-700 leading-relaxed text-base">
+        <p>
+          When you hear the word &ldquo;unity,&rdquo; it is easy to picture everyone thinking alike, dressing alike, or agreeing on everything. In the Torah, <em>Achdus</em> (Jewish unity) means the exact opposite.
+        </p>
+
+        {expanded && (
+          <>
+            <p>
+              Jews are famously opinionated—there is a reason the old joke says &ldquo;two Jews, three opinions.&rdquo; The Torah doesn’t ask us to erase our differences or fit into a single mold. Instead, it views the Jewish people as one giant, interconnected organism where every distinct part is essential for survival. Here is how the Torah breaks down why standing together matters, no matter how you practice or what you believe.
+            </p>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                1. Unity Isn’t Uniformity
+              </h3>
+              <p className="mb-2">
+                When the Jewish people arrived at Mount Sinai to receive the Torah, the text makes a famous grammatical shift. After describing the nation camping in the plural (&ldquo;they camped&rdquo;), it suddenly switches to the singular: &ldquo;Israel camped there&rdquo;—as one person with one heart.
+              </p>
+              <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
+                <strong>What it means for us:</strong> They didn&apos;t suddenly adopt the same personality or background; they shared a common purpose. You don’t have to share the same politics, lifestyle, or level of observance to be part of the same family. True unity happens when different people show up for each other anyway.
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                2. One Boat, One Crew
+              </h3>
+              <p className="mb-2">
+                A classic Talmudic teaching compares humanity—and the Jewish people—to passengers on a ship. One passenger starts drilling a hole under his own seat. When the others panic and ask what he’s doing, he replies, &ldquo;Why do you care? I&apos;m only drilling under my seat!&rdquo;
+              </p>
+              <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
+                <strong>What it means for us:</strong> Whether we like it or not, our fates are tied together. What affects one Jew in one corner of the world eventually ripples out to affect us all. Looking out for one another isn&apos;t just a nice moral gesture; it is basic survival.
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                3. Different Parts of the Same Body
+              </h3>
+              <p className="mb-2">
+                Jewish wisdom often compares the entire Jewish nation to a single human body. A body needs a brain, a heart, hands, and feet. If the eyes decided they didn&apos;t need the feet, the body couldn&apos;t go anywhere. If the hands refused to work with the brain, nothing would get built.
+              </p>
+              <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
+                <strong>What it means for us:</strong> The secular tech innovator, the artist, the traditional scholar, the social activist, and the skeptic all bring vital energy to the table. We don&apos;t succeed despite our diversity—we succeed because of it.
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                4. The Antidote to History’s Toughest Moments
+              </h3>
+              <p className="mb-2">
+                The Torah and Jewish history are brutally honest about what happens when we turn on each other. According to Jewish tradition, the ancient Temple in Jerusalem wasn&apos;t destroyed simply because external enemies were strong, but because <em>Sinat Chinam</em>—baseless hatred and internal division—weakened the people from the inside out. On the flip side, in the Book of Esther, when the Jewish community faced annihilation, Queen Esther’s first command wasn&apos;t to raise an army—it was &ldquo;Go, gather all the Jews.&rdquo;
+              </p>
+              <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
+                <strong>What it means for us:</strong> History shows that outside threats rarely distinguish between secular and religious, left and right, or observant and unaffiliated. When we are divided, we are vulnerable. When we stand shoulder-to-shoulder, we are unstoppable.
+              </p>
+            </div>
+
+            <div className="mt-4 p-4 rounded-xl bg-rose-50/80 border border-rose-200 text-indigo-950">
+              <div className="font-bold text-rose-950 mb-1">The Bottom Line:</div>
+              <p>
+                <em>Achdus</em> doesn&apos;t require you to change who you are or pretend we don&apos;t have deep disagreements. It simply asks us to remember that beneath the debates, labels, and differences, we are family. When we show up for one another, we tap into the greatest source of strength our people have ever known.
+              </p>
+            </div>
+          </>
+        )}
+      </div>
+
+      <div className="mt-5 text-center">
+        <button
+          type="button"
+          onClick={() => setExpanded(!expanded)}
+          className="px-5 py-2 rounded-full bg-rose-100 text-rose-950 border border-rose-300 text-sm font-bold hover:bg-rose-200 transition"
+        >
+          {expanded ? 'Show Less ↑' : 'Read Full Essay ↓'}
+        </button>
+      </div>
+    </section>
+  );
+}
 
