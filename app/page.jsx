@@ -356,7 +356,7 @@ export default function FastOfEstherApp() {
           />
         </div>
 
-        <button
+               <button
           type="submit"
           disabled={status.loading}
           className="w-full bg-gradient-to-r from-indigo-600 via-purple-600 to-amber-600 text-white font-bold text-lg py-3.5 rounded-xl shadow-md hover:opacity-95 transition transform active:scale-[0.99]"
@@ -364,11 +364,16 @@ export default function FastOfEstherApp() {
           {status.loading ? '...' : t.submitBtn}
         </button>
 
+        <p className="text-xs text-center text-indigo-800/80 pt-1">
+          {t.privacyNote}
+        </p>
+
         {status.message && (
           <p className={`text-center font-semibold p-2 rounded-lg ${status.error ? 'bg-red-50 text-red-600' : 'bg-emerald-50 text-emerald-700'}`}>
             {status.message}
           </p>
         )}
+
       </form>
 
       {/* Colorful Video Gallery */}
@@ -402,8 +407,6 @@ export default function FastOfEstherApp() {
                     })()}
                   </div>
         <p className="text-xs text-indigo-800/80 -mt-2">
-          🔒 For your privacy, only your first name and last initial will appear publicly.
-        </p>
 
                   <div className="text-sm font-medium text-purple-700">📍 {item.country}</div>
                   <span className="inline-block mt-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-900">
