@@ -356,20 +356,20 @@ const [formData, setFormData] = useState({
             className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
           >
             <option value="">-- {t.countryLabel} --</option>
-            <optgroup label="★ Quick Select">
-              {FEATURED_COUNTRIES.map((country) => (
-                <option key={`featured-${country}`} value={country}>
-                  {country}
-                </option>
-              ))}
-            </optgroup>
-            <optgroup label="All Countries (A–Z)">
-              {COUNTRIES.map((country) => (
-                <option key={country} value={country}>
-                  {country}
-                </option>
-              ))}
-            </optgroup>
+         <optgroup label={t.quickSelectLabel || '★ Quick Select'}>
+           {FEATURED_COUNTRIES.map((country) => (
+             <option key={`featured-${country}`} value={country}>
+               {country}
+             </option>
+           ))}
+         </optgroup>
+         <optgroup label={t.allCountriesLabel || 'All Countries (A–Z)'}>
+           {COUNTRIES.map((country) => (
+             <option key={country} value={country}>
+               {country}
+             </option>
+           ))}
+         </optgroup>
           </select>
         </div>
         {formData.country && (
@@ -410,21 +410,25 @@ const [formData, setFormData] = useState({
             onChange={(e) => setFormData({ ...formData, fastDuration: e.target.value })}
             className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
           >
-            <optgroup label="Standard Options">
-              {t.durationOptions.map((opt) => (
-                <option key={opt} value={opt}>{opt}</option>
-              ))}
-            </optgroup>
-            <optgroup label="1-Hour Increments">
-              {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((hr) => {
-                const label = hr === 1 ? '1 Hour' : `${hr} Hours`;
-                return (
-                  <option key={label} value={label}>
-                    {label}
-                  </option>
-                );
-              })}
-            </optgroup>
+         <optgroup label={t.standardOptionsLabel || 'Standard Options'}>
+           {t.durationOptions.map((opt) => (
+             <option key={opt} value={opt}>{opt}</option>
+           ))}
+         </optgroup>
+         <optgroup label={t.hourlyIncrementsLabel || '1-Hour Increments'}>
+           {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((hr) => {
+             const valueLabel = hr === 1 ? '1 Hour' : `${hr} Hours`;
+             const displayLabel =
+               hr === 1
+                 ? t.hourSingular || '1 Hour'
+                 : `${hr} ${t.hoursPlural || 'Hours'}`;
+             return (
+               <option key={valueLabel} value={valueLabel}>
+                 {displayLabel}
+               </option>
+             );
+           })}
+         </optgroup>
           </select>
         </div>
 
