@@ -389,7 +389,12 @@ export default function FastOfEstherApp() {
                   className="w-full h-48 object-cover bg-indigo-950"
                 />
                 <div className="p-4">
-                  <div className="font-bold text-lg text-indigo-950">{item.full_name}</div>
+                                  <div className="font-bold text-lg text-indigo-950">
+                    {item.first_name
+                      ? `${item.first_name}${item.last_name ? ` ${item.last_name.charAt(0).toUpperCase()}.` : ''}`
+                      : item.full_name}
+                  </div>
+
                   <div className="text-sm font-medium text-purple-700">📍 {item.country}</div>
                   <span className="inline-block mt-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-900">
                     {item.fast_duration}
