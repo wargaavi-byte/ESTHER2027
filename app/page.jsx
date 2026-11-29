@@ -16,7 +16,9 @@ export default function FastOfEstherApp() {
   const [lang, setLang] = useState('en');
   const t = translations[lang] || translations.en;
 
-  const [count, setCount] = useState(0);
+const [count, setCount] = useState(0);
+const [totalHours, setTotalHours] = useState(0);
+
   const [recentVideos, setRecentVideos] = useState([]);
   const [times, setTimes] = useState(null);
 const [formData, setFormData] = useState({
@@ -31,10 +33,39 @@ const [formData, setFormData] = useState({
   const [status, setStatus] = useState({ loading: false, message: '', error: false });
 
   const fetchDashboardData = async () => {
-    const { count: totalRows } = await supabase
+        const { data: allRows } = await supabase
       .from('participants')
-      .select('*', { count: 'exact', head: true });
-    if (totalRows !== null) setCount(totalRows);
+      .select('fast_duration');
+
+    if (allRows) {
+      setCount(allRows.length);
+
+      const hoursSum = allRows.reduce((sum, row) => {
+        const dur = (row.fast_duration || '').trim();
+
+        // Match explicit 1-12 hour increments ("1 Hour", "5 Hours", etc.)
+        const hourMatch = dur.match(/^(\d+)\s*Hour/i);
+        if (hourMatch) return sum + parseInt(hourMatch[1], 10);
+
+        // Match Full Fast (Dawn to Nightfall = 13 hours) across all 11 languages
+        if (
+          /full|dawn|מלא|גאַנצער|completo|complet|полный|ganzer|كامل|کامل/i.test(dur)
+        ) {
+          return sum + 13;
+        }
+
+        // Match Half Day / Until Noon (~6.5 hours)
+        if (
+          /half|noon|חצי|צהריים|האַלב|medio|midi|половина|meio|halber|mezza|نصف|نیمی/i.test(dur)
+        ) {
+          return sum + 6.5;
+        }
+
+        return sum;
+      }, 0);
+
+      setTotalHours(Math.round(hoursSum));
+    }
 
        const { data: videoRows } = await supabase
       .from('participants')
@@ -215,13 +246,24 @@ const [formData, setFormData] = useState({
             {t.subtitle}
           </p>
 
-                   {/* Live Voices Counter */}
-          <div className="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 shadow-inner">
-            <div className="text-4xl sm:text-5xl font-black tracking-tight text-amber-300">
-              {count.toLocaleString()}
+          {/* Live Voices & Total Hours Counter */}
+          <div className="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 shadow-inner grid grid-cols-1 sm:grid-cols-2 gap-6 divide-y sm:divide-y-0 sm:divide-x divide-white/15">
+            <div>
+              <div className="text-4xl sm:text-5xl font-black tracking-tight text-amber-300">
+                {count.toLocaleString()}
+              </div>
+              <div className="text-xs sm:text-sm uppercase tracking-widest text-indigo-200 mt-2 font-semibold">
+                {t.counterLabel}
+              </div>
             </div>
-            <div className="text-xs sm:text-sm uppercase tracking-widest text-indigo-200 mt-2 font-semibold">
-              {t.counterLabel}
+
+            <div className="pt-4 sm:pt-0">
+              <div className="text-4xl sm:text-5xl font-black tracking-tight text-amber-300">
+                {totalHours.toLocaleString()}
+              </div>
+              <div className="text-xs sm:text-sm uppercase tracking-widest text-indigo-200 mt-2 font-semibold">
+                Total Hours Pledged
+              </div>
             </div>
           </div>
 
