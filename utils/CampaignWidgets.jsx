@@ -73,7 +73,7 @@ const shareText = encodeURIComponent(
   return (
     <div className="max-w-2xl mx-auto bg-white/90 border border-indigo-200 rounded-2xl p-5 mb-8 shadow-sm text-center">
       <div className="text-sm font-bold uppercase tracking-wider text-indigo-900 mb-3">
-        📣 Invite Others to Join the 15 Million
+        📣 Invite Others Around the World to Join
       </div>
       <div className="flex flex-wrap justify-center gap-2.5">
         <a
