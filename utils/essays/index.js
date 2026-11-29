@@ -3,6 +3,8 @@ import { essaysHe } from './he';
 import { essaysEs } from './es';
 import { essaysFr } from './fr';
 import { essaysRu } from './ru';
+import { essaysPt } from './pt';
+import { essaysYi } from './yi';
 
 const ESSAYS_BY_LANG = {
   en: essaysEn,
@@ -10,6 +12,8 @@ const ESSAYS_BY_LANG = {
   es: essaysEs,
   fr: essaysFr,
   ru: essaysRu,
+  pt: essaysPt,
+  yi: essaysYi,
 };
 
 export function getEssays(lang) {
