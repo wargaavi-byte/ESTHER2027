@@ -45,3 +45,81 @@ export const COUNTRIES = [
   "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam",
   "Yemen", "Zambia", "Zimbabwe"
 ];
+export const CITIES_BY_COUNTRY = {
+  "Israel": [
+    "Jerusalem", "Tel Aviv", "Haifa", "Rishon LeZion", "Petah Tikva", "Ashdod",
+    "Netanya", "Beersheba", "Bnei Brak", "Holon", "Ramat Gan", "Rehovot",
+    "Ashkelon", "Beit Shemesh", "Modi'in", "Herzliya", "Kfar Saba", "Ra'anana",
+    "Tiberias", "Safed (Tzfat)", "Eilat", "Other"
+  ],
+  "United States": [
+    "New York, NY", "Los Angeles, CA", "Chicago, IL", "Miami, FL", "Boca Raton, FL",
+    "Fort Lauderdale, FL", "Atlanta, GA", "North Druid Hills / Decatur, GA",
+    "Sandy Springs, GA", "Boston, MA", "Brookline, MA", "Baltimore, MD",
+    "Silver Spring, MD", "Teaneck, NJ", "Lakewood, NJ", "Monsey, NY",
+    "Brooklyn, NY", "Great Neck, NY", "Philadelphia, PA", "Cleveland, OH",
+    "Detroit, MI", "Dallas, TX", "Houston, TX", "Denver, CO", "Phoenix, AZ",
+    "Seattle, WA", "San Francisco, CA", "San Diego, CA", "Las Vegas, NV",
+    "Washington, D.C.", "Other"
+  ],
+  "Canada": [
+    "Toronto, ON", "Montreal, QC", "Vancouver, BC", "Ottawa, ON",
+    "Calgary, AB", "Winnipeg, MB", "Edmonton, AB", "Hamilton, ON", "Other"
+  ],
+  "United Kingdom": [
+    "London", "Manchester", "Gateshead", "Leeds", "Birmingham",
+    "Glasgow", "Liverpool", "Bournemouth", "Brighton", "Other"
+  ],
+  "France": [
+    "Paris", "Marseille", "Lyon", "Nice", "Strasbourg",
+    "Toulouse", "Bordeaux", "Sarcelles", "Créteil", "Other"
+  ],
+  "Argentina": [
+    "Buenos Aires", "Córdoba", "Rosario", "Tucumán", "Mendoza", "La Plata", "Other"
+  ],
+  "Australia": [
+    "Melbourne", "Sydney", "Perth", "Brisbane", "Adelaide", "Gold Coast", "Other"
+  ],
+  "Brazil": [
+    "São Paulo", "Rio de Janeiro", "Porto Alegre", "Belo Horizonte", "Curitiba", "Brasília", "Other"
+  ],
+  "Germany": [
+    "Berlin", "Munich", "Frankfurt", "Hamburg", "Cologne", "Düsseldorf", "Other"
+  ],
+  "Russia": [
+    "Moscow", "Saint Petersburg", "Kazan", "Yekaterinburg", "Novosibirsk", "Other"
+  ],
+  "South Africa": [
+    "Johannesburg", "Cape Town", "Durban", "Pretoria", "Other"
+  ],
+  "Mexico": [
+    "Mexico City", "Guadalajara", "Monterrey", "Tijuana", "Cancún", "Other"
+  ],
+  "Panama": [
+    "Panama City", "David", "Colón", "Other"
+  ],
+  "Ukraine": [
+    "Kyiv", "Dnipro", "Odesa", "Kharkiv", "Lviv", "Uman", "Other"
+  ],
+  "Belgium": [
+    "Antwerp", "Brussels", "Ghent", "Liège", "Other"
+  ],
+  "Netherlands": [
+    "Amsterdam", "Rotterdam", "The Hague", "Utrecht", "Other"
+  ],
+  "Switzerland": [
+    "Zurich", "Geneva", "Basel", "Bern", "Lausanne", "Other"
+  ],
+  "Italy": [
+    "Rome", "Milan", "Florence", "Turin", "Venice", "Other"
+  ],
+  "Spain": [
+    "Madrid", "Barcelona", "Valencia", "Málaga", "Seville", "Other"
+  ],
+  "India": [
+    "Mumbai", "New Delhi", "Bengaluru", "Kolkata", "Pune", "Other"
+  ],
+  "United Arab Emirates": [
+    "Dubai", "Abu Dhabi", "Sharjah", "Other"
+  ]
+};
