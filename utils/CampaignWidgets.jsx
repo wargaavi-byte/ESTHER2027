@@ -281,4 +281,85 @@ export function ProudToBeJewishCard() {
     </section>
   );
 }
+export function WhyFastCard() {
+  const [expanded, setExpanded] = useState(false);
+
+  return (
+    <section className="max-w-2xl mx-auto bg-white/95 backdrop-blur border-t-4 border-indigo-600 rounded-2xl p-6 sm:p-8 mb-8 shadow-md text-left">
+      <h2
+        style={{ fontFamily: 'var(--font-cinzel), serif' }}
+        className="text-2xl sm:text-3xl font-extrabold text-indigo-950 mb-4 text-center"
+      >
+        Why Fast? The Torah’s Perspective on Stepping Back
+      </h2>
+
+      <div className="space-y-4 text-gray-700 leading-relaxed text-base">
+        <p>
+          In modern life, we are constantly consuming—food, information, entertainment, and distractions. When the Torah introduces the concept of fasting, it isn’t about self-punishment, suffering, or earning points with the divine. Instead, it is a deliberate, radical pause designed to strip away physical distractions so you can focus entirely on what actually matters.
+        </p>
+
+        {expanded && (
+          <>
+            <p className="font-medium text-indigo-950">
+              Think of a fast day as an intentional system reboot. By temporarily setting aside our most basic physical needs, we create space for clarity, empathy, and personal accountability.
+            </p>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                1. Shifting Focus from the Physical to the Essential
+              </h3>
+              <p>
+                Most of our daily routine revolves around maintaining our physical selves—planning meals, eating, and satisfying immediate cravings. Fasting interrupts that autopilot. When you remove the constant cycle of consumption for 25 hours, you suddenly realize how much of your mental energy goes toward physical upkeep, freeing up bandwidth to examine your values, your relationships, and the direction of your life.
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                2. Resetting Your Habits and Mindset
+              </h3>
+              <p>
+                The Hebrew word for repentance or return is <em>Teshuvah</em>, which literally means &ldquo;returning&rdquo; to your best, most authentic self. In Jewish thought, fasting is a tool to aid this reset. Stepping away from physical comforts reminds you that you are not controlled by your impulses or routines. You have the agency to stop, evaluate your choices, and chart a new course.
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                3. Cultivating Deep Empathy
+              </h3>
+              <p>
+                Hunger is a universal human experience, yet for many of us, it is an abstract concept. Voluntarily experiencing hunger and thirst bridges the gap between knowing that others suffer and actually feeling a fraction of that vulnerability. The prophets in the Torah explicitly warn against fasting if it doesn&apos;t lead to action: a meaningful fast must translate into feeding the hungry, supporting the vulnerable, and acting with greater kindness once the fast ends.
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <h3 className="text-lg font-bold text-indigo-900 mb-1">
+                4. Collective Memory and Resilience
+              </h3>
+              <p>
+                Beyond personal reflection, Jewish fast days are shared communal experiences. Whether it is the introspective reset of Yom Kippur or the historical remembrance of Tisha B&apos;Av, fasting connects you to millions of Jews across the globe—and across thousands of years—who have paused on the exact same day. It is a visceral way of holding onto shared history and resilience without needing a single word.
+              </p>
+            </div>
+
+            <div className="mt-4 p-4 rounded-xl bg-indigo-50/90 border border-indigo-200 text-indigo-950">
+              <div className="font-bold text-indigo-950 mb-1">The Bottom Line:</div>
+              <p>
+                In the Torah’s view, fasting is never the end goal; it is a catalyst. You don&apos;t fast to feel bad—you fast to clear the noise, sharpen your focus, and return to the world more grounded, compassionate, and intentional than you were the day before.
+              </p>
+            </div>
+          </>
+        )}
+      </div>
+
+      <div className="mt-5 text-center">
+        <button
+          type="button"
+          onClick={() => setExpanded(!expanded)}
+          className="px-5 py-2 rounded-full bg-indigo-100 text-indigo-950 border border-indigo-300 text-sm font-bold hover:bg-indigo-200 transition"
+        >
+          {expanded ? 'Show Less ↑' : 'Read Full Essay ↓'}
+        </button>
+      </div>
+    </section>
+  );
+}
 
