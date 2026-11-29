@@ -116,60 +116,33 @@ const [formData, setFormData] = useState({
       uploadedVideoUrl = uploadData.path;
     }
 
- const combinedName = `${formData.firstName.trim()} ${formData.lastName.trim()}`;
+    const combinedName = `${formData.firstName.trim()} ${formData.lastName.trim()}`;
+    const locationDisplay =
+      formData.city && formData.city !== 'Other'
+        ? `${formData.city}, ${formData.country}`
+        : formData.country;
 
- const { error: dbError } = await supabase.from('participants').insert([
-   {
-     first_name: formData.firstName.trim(),
-     last_name: formData.lastName.trim(),
-     full_name: combinedName,
-const locationDisplay =
-         {formData.country && (
-          <div>
-            <label className="block font-semibold text-indigo-950 mb-1">
-              City / Metropolitan Area
-            </label>
-            {CITIES_BY_COUNTRY[formData.country] ? (
-              <select
-                required
-                value={formData.city}
-                onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
-              >
-                <option value="">-- Select Your City --</option>
-                {CITIES_BY_COUNTRY[formData.country].map((city) => (
-                  <option key={city} value={city}>
-                    {city}
-                  </option>
-                ))}
-              </select>
-            ) : (
-              <input
-                type="text"
-                placeholder="Enter your city"
-                value={formData.city}
-                onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
-              />
-            )}
-          </div>
-        )}
+    const { error: dbError } = await supabase.from('participants').insert([
+      {
+        first_name: formData.firstName.trim(),
+        last_name: formData.lastName.trim(),
+        full_name: combinedName,
+        country: locationDisplay,
+        fast_duration: formData.fastDuration,
+        video_url: uploadedVideoUrl,
+        language: lang,
+      },
+    ]);
 
+    if (dbError) {
+      setStatus({ loading: false, message: dbError.message, error: true });
+    } else {
+      setStatus({ loading: false, message: t.successMsg, error: false });
+      setFormData({ firstName: '', lastName: '', country: '', city: '', fastDuration: t.durationOptions });
+      setVideoFile(null);
+      fetchDashboardData();
+    }
 
-     fast_duration: formData.fastDuration,
-     video_url: uploadedVideoUrl,
-     language: lang,
-   },
- ]);
-
- if (dbError) {
-   setStatus({ loading: false, message: dbError.message, error: true });
- } else {
-   setStatus({ loading: false, message: t.successMsg, error: false });
-   setFormData({ firstName: '', lastName: '', country: '', fastDuration: t.durationOptions });
-   setVideoFile(null);
-   fetchDashboardData();
- }
 
   };
   return (
@@ -366,7 +339,36 @@ const locationDisplay =
             </optgroup>
           </select>
         </div>
-
+ {formData.country && (
+          <div>
+            <label className="block font-semibold text-indigo-950 mb-1">
+              City / Metropolitan Area
+            </label>
+            {CITIES_BY_COUNTRY[formData.country] ? (
+              <select
+                required
+                value={formData.city}
+                onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+                className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
+              >
+                <option value="">-- Select Your City --</option>
+                {CITIES_BY_COUNTRY[formData.country].map((city) => (
+                  <option key={city} value={city}>
+                    {city}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <input
+                type="text"
+                placeholder="Enter your city"
+                value={formData.city}
+                onChange={(e) => setFormData({ ...formData, city: e.target.value })}
+                className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl transition"
+              />
+            )}
+          </div>
+        )}
                    <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.durationLabel}</label>
           <select
