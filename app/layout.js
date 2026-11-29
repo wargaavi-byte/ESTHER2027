@@ -15,7 +15,7 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata = {
   title: 'HER NAME WAS ESTHER — March 22, 2027',
-  description: 'On March 22, 2027, 15 million voices unite worldwide in fasting, remembrance, and solidarity.',
+description: 'On March 22, 2027, 15 million Jewish voices unite worldwide in fasting, remembrance, and solidarity.',
 };
 
 export default function RootLayout({ children }) {
