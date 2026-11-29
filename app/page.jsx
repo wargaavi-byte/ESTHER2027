@@ -148,7 +148,8 @@ const [formData, setFormData] = useState({
   return (
     <main dir={t.dir} className="max-w-4xl mx-auto p-6 font-sans">
       {/* Colorful Language Switcher (highlights active language in royal indigo) */}
-      <div className="flex flex-wrap justify-end gap-2 mb-8">
+      <div className="flex flex-wrap justify-center gap-2 mb-8">
+
         {[
           ['en', 'English'],
           ['he', 'עברית'],
