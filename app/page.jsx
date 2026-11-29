@@ -409,13 +409,14 @@ export default function FastOfEstherApp() {
         <p className="text-xs text-indigo-800/80 -mt-2">
 
                   <div className="text-sm font-medium text-purple-700">📍 {item.country}</div>
-                  <span className="inline-block mt-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-900">
+                                  <span className="inline-block mt-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-900">
                     {item.fast_duration}
                   </span>
-                  </div>
                 </div>
+              </div>
             ))}
           </div>
+
         )}
       </section>
     </main>
