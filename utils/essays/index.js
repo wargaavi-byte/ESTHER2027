@@ -14,3 +14,4 @@ const ESSAYS_BY_LANG = {
 
 export function getEssays(lang) {
   return ESSAYS_BY_LANG[lang] || essaysEn;
+}
