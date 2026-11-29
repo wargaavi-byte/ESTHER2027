@@ -275,7 +275,7 @@ const [formData, setFormData] = useState({
    {/* Social Share Bar */}
   
       {/* Styled Registration & Video Form */}
-      <form onSubmit={handleSubmit} className="max-w-2xl mx-auto space-y-4 bg-white/95 p-7 border-t-4 border-indigo-600 rounded-2xl shadow-lg mb-14">
+     <form id="pledge-form" onSubmit={handleSubmit} className="scroll-mt-8 max-w-2xl mx-auto space-y-4 bg-white/95 p-7 border-t-4 border-indigo-600 rounded-2xl shadow-lg mb-14">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
        <div>
          <label className="block font-semibold text-indigo-950 mb-1">
