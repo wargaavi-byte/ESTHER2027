@@ -3,7 +3,6 @@
 import { useState } from 'react';
 import { getFastOfEsther2027 } from './getFastTimes';
 import { getEssays } from './essays';
-import { getEssays } from './essays';
 import { translations } from './translations';
 
 const MAJOR_CITIES = [
