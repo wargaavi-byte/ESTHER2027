@@ -273,13 +273,13 @@ const [formData, setFormData] = useState({
      <ManualCitySelector onSelectTimes={setTimes} />
    </section>
 
-   <HiddenBlueprintCard />
+        <HiddenBlueprintCard lang={lang} />
 
-   <ProudToBeJewishCard />
+      <ProudToBeJewishCard lang={lang} />
 
-   <WhyFastCard />
+      <WhyFastCard lang={lang} />
 
-   <StrongerTogetherCard />
+      <StrongerTogetherCard lang={lang} />
 
    <SocialShareBar />
    {/* Social Share Bar */}
