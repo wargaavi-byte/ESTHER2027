@@ -1,3 +1,17 @@
+export const FEATURED_COUNTRIES = [
+  "Israel",
+  "United States",
+  "Canada",
+  "United Kingdom",
+  "France",
+  "Argentina",
+  "Australia",
+  "Brazil",
+  "Germany",
+  "Russia",
+  "South Africa"
+];
+
 export const COUNTRIES = [
   "Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda",
   "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain",
