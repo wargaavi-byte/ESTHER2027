@@ -367,6 +367,9 @@ export default function FastOfEstherApp() {
         <p className="text-xs text-center text-indigo-800/80 pt-1">
           {t.privacyNote}
         </p>
+        <p className="text-xs text-center text-indigo-800/80 pt-1">
+          {t.privacyNote || '🔒 For your privacy, only your first name and last initial will appear publicly.'}
+        </p>
 
         {status.message && (
           <p className={`text-center font-semibold p-2 rounded-lg ${status.error ? 'bg-red-50 text-red-600' : 'bg-emerald-50 text-emerald-700'}`}>
