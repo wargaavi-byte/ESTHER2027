@@ -5,7 +5,7 @@ import { createClient } from '@supabase/supabase-js';
 import { getFastOfEsther2027 } from '../utils/getFastTimes';
 import { translations } from '../utils/translations';
 import { ManualCitySelector, SocialShareBar, HiddenBlueprintCard, ProudToBeJewishCard, WhyFastCard } from '../utils/CampaignWidgets';
-import { COUNTRIES } from '../utils/countries';
+import { FEATURED_COUNTRIES, COUNTRIES } from '../utils/countries';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -282,7 +282,7 @@ export default function FastOfEstherApp() {
           />
         </div>
 
-               <div>
+            <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.countryLabel}</label>
           <select
             required
@@ -291,14 +291,22 @@ export default function FastOfEstherApp() {
             className="w-full border border-indigo-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none p-2.5 rounded-xl bg-white transition"
           >
             <option value="">-- {t.countryLabel} --</option>
-            {COUNTRIES.map((country) => (
-              <option key={country} value={country}>
-                {country}
-              </option>
-            ))}
+            <optgroup label="★ Quick Select">
+              {FEATURED_COUNTRIES.map((country) => (
+                <option key={`featured-${country}`} value={country}>
+                  {country}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="All Countries (A–Z)">
+              {COUNTRIES.map((country) => (
+                <option key={country} value={country}>
+                  {country}
+                </option>
+              ))}
+            </optgroup>
           </select>
         </div>
-
 
         <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.durationLabel}</label>
