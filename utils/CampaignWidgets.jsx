@@ -242,27 +242,24 @@ export function ProudToBeJewishCard() {
               <p className="mb-2">
                 The Torah isn&apos;t just ancient history; it’s a family album. Every generation of Jews has carried this story forward through empires, exiles, and unimaginable challenges, refusing to disappear.
               </p>
-              <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
-                <strong>What it means for us:</strong> Resilience is in our DNA. Whether you light Shabbat candles every week or only eat bagels on Sunday, you are a living link in one of the longest-running, most resilient human stories on earth.
+                           <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
+                <strong>What it means for us:</strong> You don’t need a synagogue to live out Torah values. Practicing fairness in business, showing up for a friend in need, taking a true day to unplug from work, and repairing the world (<em>Tikkun Olam</em>) are all deeply rooted in the Torah’s blueprint for a good life.
               </p>
             </div>
 
             <div className="pt-2">
               <h3 className="text-lg font-bold text-indigo-900 mb-1">
-                3. Purpose Over Perfection
+                5. A Radical Vision of Human Dignity
               </h3>
               <p className="mb-2">
-                In the Torah, none of our foundational heroes are flawless. Moses had a speech impediment and lost his temper; Jacob made mistakes; King David had major personal failings. The Torah intentionally leaves their flaws in the text to prove a point: you don’t have to be a saint to matter.
+                Thousands of years ago, when ancient societies were built on rigid class systems and absolute rulers, the Torah introduced revolutionary ideas: that every single human being is created in the divine image (<em>B&apos;tzelem Elohim</em>), that no ruler is above the law, and that a society is judged by how it treats the vulnerable—the stranger, the widow, and the orphan.
               </p>
               <p className="pl-3 border-l-2 border-indigo-300 text-gray-800">
-What it means for us: Judaism isn’t an “all-or-nothing” club. The Torah teaches that our value comes from trying to grow, taking responsibility when we mess up, and showing up for others—not from being perfect.
+                <strong>What it means for us:</strong> Modern concepts of human rights, social justice, and universal education have deep roots in our text. Being proud to be Jewish means taking pride in a heritage that helped introduce moral responsibility to the world.
+              </p>
+            </div>
 
-4. Turning Ordinary Life Into Something Meaningful
-The core message of the Torah is about elevating the physical, everyday world rather than escaping from it. It takes basic human routines—eating, working, resting, building relationships—and asks how we can bring intention, gratitude, and ethics into them.
-You don’t need a synagogue to live out Torah values. Practicing fairness in business, showing up for a friend in need, taking a true day to unplug from work, and repairing the world (Tikkun Olam) are all deeply rooted in the Torah’s blueprint for a good life.
-5. A Radical Vision of Human Dignity
-Thousands of years ago, when ancient societies were built on rigid class systems and absolute rulers, the Torah introduced revolutionary ideas: that every single human being is created in the divine image (B'tzelem Elohim), that no ruler is above the law, and that a society is judged by how it treats the vulnerable—the stranger, the widow, and the orphan.
-Modern concepts of human rights, social justice, and universal education have deep roots in our text. Being proud to be Jewish means taking pride in a heritage that helped introduce moral responsibility to the world.
+            <div className="mt-4 p-4 rounded-xl bg-amber-50/80 border border-amber-300 text-indigo-950">
 The Bottom Line:
 The Torah doesn't ask you to check your brain at the door or fit into a rigid box. It reminds you that you come from a people of thinkers, survivors, and builders who have spent thousands of years trying to make the world a little bit better. That is a legacy worth claiming—on your own terms.
 </>
