@@ -384,17 +384,17 @@ export default function FastOfEstherApp() {
           <p className="text-center text-indigo-800/70 bg-white/70 p-6 rounded-2xl max-w-md mx-auto">{t.noVideos}</p>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            {recentVideos.map((item) => (
+                       {recentVideos.map((item) => (
               <div key={item.id} className="bg-white border-b-4 border-purple-500 rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition">
                 <video
                   src={item.publicUrl}
                   controls
                   playsInline
-                  preload="metadata"
+                  preload="auto"
                   className="w-full h-48 object-cover bg-indigo-950"
                 />
                 <div className="p-4">
-                                                    <div className="font-bold text-lg text-indigo-950">
+                  <div className="font-bold text-lg text-indigo-950">
                     {(() => {
                       if (item.first_name) {
                         return `${item.first_name}${item.last_name ? ` ${item.last_name.charAt(0).toUpperCase()}.` : ''}`;
@@ -406,19 +406,10 @@ export default function FastOfEstherApp() {
                       return parts[0] || '';
                     })()}
                   </div>
-        <p className="text-xs text-indigo-800/80 -mt-2">
-
                   <div className="text-sm font-medium text-purple-700">📍 {item.country}</div>
-                                  <span className="inline-block mt-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-900">
+                  <span className="inline-block mt-2 px-2.5 py-0.5 text-xs font-semibold rounded-full bg-amber-100 text-amber-900">
                     {item.fast_duration}
                   </span>
                 </div>
               </div>
             ))}
-          </div>
-
-        )}
-      </section>
-    </main>
-  );
-}
