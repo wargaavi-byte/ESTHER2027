@@ -248,17 +248,17 @@ const [formData, setFormData] = useState({
      <h2 className="font-bold text-amber-950 mb-3 text-lg">
        {t.fastTimesHeader} {times?.locationName ? `(${times.locationName})` : ''}
      </h2>
-     {times ? (
-       <div className="flex flex-col sm:flex-row justify-around gap-3 text-lg">
-         <div className="bg-white/80 px-4 py-2 rounded-xl shadow-sm text-amber-900">
-           🌅 <strong>{t.starts}:</strong> {times.fastStarts}
-         </div>
-         <div className="bg-white/80 px-4 py-2 rounded-xl shadow-sm text-indigo-950">
-           ✨ <strong>{t.ends}:</strong> {times.fastEnds}
-         </div>
-       </div>
-     ) : (
-       <p className="text-sm text-amber-900">Select your city below to view your March 22, 2027 fast times:</p>
+            {times ? (
+          <div className="flex flex-col sm:flex-row justify-around gap-3 text-lg">
+            <div className="bg-white/80 px-4 py-2 rounded-xl shadow-sm text-amber-900">
+              🌅 <strong>{t.starts}:</strong> {times.fastStarts}
+            </div>
+            <div className="bg-white/80 px-4 py-2 rounded-xl shadow-sm text-indigo-950">
+              ✨ <strong>{t.ends}:</strong> {times.fastEnds}
+            </div>
+          </div>
+        ) : (
+      <p className="text-sm text-amber-900">Select your city below to view your March 22, 2027 fast times:</p>
      )}
      <ManualCitySelector onSelectTimes={setTimes} />
    </section>
