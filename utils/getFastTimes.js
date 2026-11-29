@@ -1,23 +1,30 @@
 export async function getFastOfEsther2027(latitude, longitude, timezone) {
   const date = '2027-03-22';
-  const url = `https://hebcal.com{latitude}&longitude=${longitude}&tzid=${encodeURIComponent(timezone)}&date=${date}`;
+  const url = `https://hebcal.com{latitude}&longitude=${longitude}&date=${date}`;
 
   const response = await fetch(url);
   if (!response.ok) throw new Error('Failed to fetch Zmanim');
-  
+
   const data = await response.json();
-  
+  const times = data.times || {};
+
   const formatTime = (isoString) => {
-    return new Date(isoString).toLocaleTimeString([], { 
-      hour: '2-digit', 
+    if (!isoString) return 'N/A';
+    const d = new Date(isoString);
+    if (isNaN(d.getTime())) return 'N/A';
+    return d.toLocaleTimeString([], {
+      hour: '2-digit',
       minute: '2-digit',
-      timeZone: timezone 
+      timeZone: timezone || data.location?.tzid || 'UTC',
     });
   };
 
+  const startIso = times.alotHaShachar || times.sunrise;
+  const endIso = times.tzeit7083deg || times.tzeit85deg || times.sunset;
+
   return {
-    fastStarts: formatTime(data.times.alotHaShachar),
-    fastEnds: formatTime(data.times.tzeit7083deg),
-    locationName: data.location?.title || 'Your Location'
+    fastStarts: formatTime(startIso),
+    fastEnds: formatTime(endIso),
+    locationName: data.location?.title || 'Your Location',
   };
 }
