@@ -6,6 +6,19 @@ import { getFastOfEsther2027 } from '../utils/getFastTimes';
 import { translations } from '../utils/translations';
 import { ManualCitySelector, SocialShareBar, HiddenBlueprintCard, ProudToBeJewishCard, WhyFastCard, StrongerTogetherCard } from '../utils/CampaignWidgets';
 import { FEATURED_COUNTRIES, COUNTRIES, CITIES_BY_COUNTRY } from '../utils/countries';
+const LANGUAGE_BUTTONS = [
+  { code: 'en', label: 'English' },
+  { code: 'he', label: 'עברית (Hebrew)' },
+  { code: 'yi', label: 'ייִדיש (Yiddish)' },
+  { code: 'es', label: 'Español' },
+  { code: 'fr', label: 'Français' },
+  { code: 'ru', label: 'Русский' },
+  { code: 'pt', label: 'Português' },
+  { code: 'de', label: 'Deutsch' },
+  { code: 'it', label: 'Italiano' },
+  { code: 'ar', label: 'العربية' },
+  { code: 'fa', label: 'فارسی' },
+];
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -179,29 +192,28 @@ const [formData, setFormData] = useState({
   return (
     <main dir={t.dir} className="max-w-4xl mx-auto p-6 font-sans">
       {/* Colorful Language Switcher (highlights active language in royal indigo) */}
-           {/* Colorful Language Switcher (6 on top, 5 below) */}
-      <div className="flex flex-col items-center gap-2 mb-8">
-        {[Object.keys(translations).slice(0, 6), Object.keys(translations).slice(6)].map(
-          (rowCodes, rowIdx) => (
-            <div key={rowIdx} className="flex flex-wrap justify-center gap-2">
-              {rowCodes.map((code) => (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => handleLanguageChange(code)}
-                  className={`px-3.5 py-1.5 rounded-full text-sm font-semibold border transition shadow-sm ${
-                    lang === code
-                      ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white border-transparent scale-105'
-                      : 'bg-white/90 text-indigo-900 border-indigo-200 hover:bg-indigo-50'
-                  }`}
-                >
-                  {translations[code].langName}
-                </button>
-              ))}
-            </div>
-          )
-        )}
+                {/* Royal Language Switcher (6 on top, 5 below) */}
+      <div className="flex flex-col items-center gap-3 mb-8">
+        {[LANGUAGE_BUTTONS.slice(0, 6), LANGUAGE_BUTTONS.slice(6)].map((row, rowIdx) => (
+          <div key={rowIdx} className="flex flex-wrap justify-center gap-2.5 sm:gap-3">
+            {row.map(({ code, label }) => (
+              <button
+                key={code}
+                type="button"
+                onClick={() => handleLanguageChange(code)}
+                className={`px-5 py-2.5 rounded-full text-sm sm:text-base font-bold border-2 transition shadow-md cursor-pointer ${
+                  lang === code
+                    ? 'bg-gradient-to-r from-indigo-700 via-purple-700 to-indigo-800 text-amber-300 border-amber-400 scale-105 shadow-lg'
+                    : 'bg-white text-indigo-950 border-indigo-200 hover:border-amber-400 hover:bg-amber-50/70'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        ))}
       </div>
+
 
 
            {/* Royal Hero Banner */}
