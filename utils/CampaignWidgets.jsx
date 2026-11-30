@@ -195,3 +195,47 @@ export function StrongerTogetherCard({ lang = 'en' }) {
   const e = getEssays(lang);
   return <EssayCard data={e.unity} readMore={e.readMore} showLess={e.showLess} borderColor="border-rose-500" badgeBg="bg-rose-100" badgeText="text-rose-950" badgeBorder="border-rose-300" />;
 }
+export function RoyalFrame({ children }) {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-indigo-950 via-purple-950 to-indigo-950 p-2.5 sm:p-5 md:p-7">
+      {/* Outer Gold Metallic Frame */}
+      <div className="relative max-w-6xl mx-auto rounded-[2rem] p-[3px] bg-gradient-to-br from-amber-300 via-yellow-500 to-amber-300 shadow-[0_0_50px_rgba(251,191,36,0.25)]">
+        {/* Inner Royal Parchment / Soft Lavender-Gold Backdrop */}
+        <div className="relative rounded-[1.85rem] bg-gradient-to-br from-indigo-50 via-purple-50/95 to-amber-50/95 p-3 sm:p-6 md:p-8 overflow-hidden">
+          {/* Secondary Thin Inner Gold Filigree Border */}
+          <div className="pointer-events-none absolute inset-2.5 sm:inset-4 rounded-[1.4rem] border border-amber-400/60" />
+
+          {/* Four Ornate Royal Corner Flourishes */}
+          <div className="pointer-events-none absolute top-4 left-4 sm:top-6 sm:left-6 text-amber-500/80 text-xl sm:text-2xl select-none">
+            ❖
+          </div>
+          <div className="pointer-events-none absolute top-4 right-4 sm:top-6 sm:right-6 text-amber-500/80 text-xl sm:text-2xl select-none">
+            ❖
+          </div>
+          <div className="pointer-events-none absolute bottom-4 left-4 sm:bottom-6 sm:left-6 text-amber-500/80 text-xl sm:text-2xl select-none">
+            ❖
+          </div>
+          <div className="pointer-events-none absolute bottom-4 right-4 sm:bottom-6 sm:right-6 text-amber-500/80 text-xl sm:text-2xl select-none">
+            ❖
+          </div>
+
+          {/* Top & Bottom Center Crown Ornaments */}
+          <div className="pointer-events-none flex justify-center items-center gap-2 text-amber-600/80 text-xs tracking-[0.35em] uppercase font-bold mb-2 select-none">
+            <span>✦</span>
+            <span>♛</span>
+            <span>✦</span>
+          </div>
+
+          {/* Page Content */}
+          <div className="relative z-10">{children}</div>
+
+          <div className="pointer-events-none flex justify-center items-center gap-2 text-amber-600/80 text-xs tracking-[0.35em] uppercase font-bold mt-4 select-none">
+            <span>✦</span>
+            <span>♛</span>
+            <span>✦</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
