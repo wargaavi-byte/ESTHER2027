@@ -124,5 +124,31 @@ meaning: "Les menaces extérieures font rarement la distinction entre laïques e
 ],
 bottomLineTitle: "En Conclusion :",
 bottomLine: "A’hdout ne vous demande pas de changer qui vous êtes ni de nier nos désaccords. Elle nous invite simplement à nous souvenir qu’au-delà des étiquettes et des différences, nous sommes une famille."
-}
+},
+    everyStep: {
+    title: "Pas de « Tout ou Rien » : Pourquoi Chaque Pas Compte dans la Torah",
+    hook: "L’une des plus grandes idées reçues sur le judaïsme est qu’il s’agirait d’un choix binaire : soit on applique strictement chaque tradition, soit on ne le fait pas « correctement ». Pour de nombreux Juifs laïques, cette mentalité du « tout ou rien » crée une barrière invisible face à leur propre héritage.",
+    intro: "Pourtant, dans la Torah elle-même, c’est exactement l’inverse. Le judaïsme n’a jamais été conçu comme un examen éliminatoire, mais repose sur l’idée que chaque acte porteur de sens a sa propre valeur :",
+    sections: [
+      {
+        heading: "1. Chaque Mitsva a une Valeur Indépendante",
+        body: "Dans la culture moderne, nous voyons souvent l’engagement comme un interrupteur marche/arrêt. Dans la Torah, chaque mitsva (dont la racine tsavta signifie « connexion ») est une étincelle autonome. Allumer les bougies de Chabbat le vendredi soir ne perd pas son sens parce que vous prenez la voiture le samedi. Jeûner à Yom Kippour, célébrer un Séder de Pessa’h ou donner la tsédaka sont des moments complets de lien. Faire une seule chose n’est pas hypocrite : c’est authentique."
+      },
+      {
+        heading: "2. La Torah Célèbre le Chemin, Pas la Perfection Immédiate",
+        body: "À la sortie d’Égypte, les Israélites n’ont pas atteint le mont Sinaï en une nuit. La Torah détaille leurs 42 étapes dans le désert — avancées, pauses et maturation progressive. De même, de Moïse au roi David, nos grandes figures étaient profondément humaines et imparfaites. La vie juive est une question de direction, pas de perfection."
+      },
+      {
+        heading: "3. L’Appartenance Précède la Pratique",
+        body: "Dans la Torah, votre appartenance est inconditionnelle : vous faites partie de l’histoire familiale simplement parce que vous êtes là. Que vous viviez votre héritage une fois par an, chaque semaine ou à travers des valeurs comme le Tikkoun Olam et le ’Hessed, votre place à table est permanente."
+      },
+      {
+        heading: "4. « Un Peu de Lumière Repousse Beaucoup d’Obscurité »",
+        body: "La philosophie juive enseigne un principe simple et fort : on ne combat pas l’obscurité avec un bâton, on allume simplement une lumière. Même une petite flamme fait reculer l’ombre. La Torah vous invite à saisir aujourd’hui la parcelle de sagesse ou d’éthique qui vous parle."
+      }
+    ],
+    bottomLineTitle: "En Conclusion :",
+    bottomLine: "Le judaïsme n’est pas un bloc indivisible où rejeter un élément obligerait à quitter toute la table. C’est un héritage de 3 000 ans qui vous appartient. Prenez ce qui résonne en vous, laissez la culpabilité derrière vous et appropriez-vous votre histoire."
+  }
+
 };
