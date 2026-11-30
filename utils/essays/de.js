@@ -124,5 +124,31 @@ meaning: "Äußere Bedrohungen unterscheiden selten zwischen säkular und religi
 ],
 bottomLineTitle: "Das Fazit:",
 bottomLine: "Achdut verlangt nicht, dass du dich veränderst oder so tust, als gäbe es keine Meinungsverschiedenheiten. Es erinnert uns daran, dass wir unter allen Etiketten und Unterschieden eine Familie sind."
-}
+},
+    everyStep: {
+    title: "Kein ‚Alles oder Nichts‘: Warum Jeder Einzelne Schritt in der Tora Zählt",
+    hook: "Eines der größten Missverständnisse über das Judentum ist die Vorstellung einer binären Wahl: Entweder man befolgt jede einzelne Tradition streng, oder man macht es nicht ‚richtig‘. Für viele säkulare Juden schafft dieses ‚Alles-oder-Nichts‘-Denken eine unsichtbare Barriere zum eigenen Erbe.",
+    intro: "Doch wenn man in die Tora selbst schaut, gilt genau das Gegenteil. Das Judentum war nie als Bestehen-oder-Durchfallen-Prüfung gedacht, sondern beruht auf dem Gedanken, dass jede sinnvolle Handlung für sich steht und enormes Gewicht hat:",
+    sections: [
+      {
+        heading: "1. Jede Mizwa Hat Eigenständigen Wert",
+        body: "In der modernen Kultur behandeln wir Verpflichtungen oft wie einen Ein-/Aus-Schalter. In der Tora wirkt jüdische Weisheit wie eine Sammlung einzelner Funken. Das Wort Mizwa stammt von der Wurzel Zawtah – ‚Verbindung‘. Schabbatkerzen am Freitagabend anzuzünden verliert nicht an Bedeutung, weil man am Samstag Auto fährt. An Jom Kippur zu fasten, einen Pessach-Seder zu feiern oder Zedaka zu geben sind vollständige Momente der Verbundenheit."
+      },
+      {
+        heading: "2. Die Tora Feiert den Weg, Nicht Sofortige Perfektion",
+        body: "Als die Israeliten Ägypten verließen, marschierten sie nicht über Nacht zum Berg Sinai. Die Tora beschreibt ausführlich ihre 42 Stationen in der Wüste – Vorankommen, Innehalten und allmähliches Wachsen. Ebenso waren unsere größten Gestalten, von Moses bis König David, zutiefst menschlich und unvollkommen. Jüdisches Leben handelt von Richtung, nicht von Perfektion."
+      },
+      {
+        heading: "3. Zugehörigkeit Kommt Vor dem Tun",
+        body: "In der Tora ist deine Zugehörigkeit bedingungslos: Du bist Teil der Familiengeschichte, einfach weil du da bist. Ob du dein Erbe einmal im Jahr, jede Woche oder durch Werte wie Tikkun Olam und Chessed lebst – dein Platz am Tisch ist dauerhaft."
+      },
+      {
+        heading: "4. ‚Ein Wenig Licht Vertreibt Viel Dunkelheit‘",
+        body: "Jüdische Philosophie lehrt ein einfaches, starkes Prinzip: Man bekämpft Dunkelheit nicht mit einem Stock, sondern zündet ein Licht an. Selbst eine winzige Flamme drängt Schatten zurück. Die Tora lädt dich ein, genau das Stück Weisheit oder Ethik aufzunehmen, das dich heute anspricht."
+      }
+    ],
+    bottomLineTitle: "Das Fazit:",
+    bottomLine: "Das Judentum ist kein Gesamtpaket, bei dem das Ablehnen eines Teils bedeutet, den ganzen Tisch zu verlassen. Es ist ein 3.000 Jahre altes Erbe, das dir gehört. Nimm mit, was dich berührt, lass Schuldgefühle hinter dir und nimm dein Erbe zu deinen eigenen Bedingungen an."
+  }
+
 };
