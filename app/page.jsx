@@ -179,35 +179,30 @@ const [formData, setFormData] = useState({
   return (
     <main dir={t.dir} className="max-w-4xl mx-auto p-6 font-sans">
       {/* Colorful Language Switcher (highlights active language in royal indigo) */}
-      <div className="flex flex-wrap justify-center gap-2 mb-8">
-
-        {[
-          ['en', 'English'],
-          ['he', 'עברית'],
-          ['yi', 'ייִדיש'],
-          ['es', 'Español'],
-          ['fr', 'Français'],
-          ['ru', 'Русский'],
-          ['pt', 'Português'],
-          ['de', 'Deutsch'],
-          ['it', 'Italiano'],
-          ['ar', 'العربية'],
-          ['fa', 'فارسی'],
-        ].map(([code, label]) => (
-          <button
-            key={code}
-            type="button"
-            onClick={() => handleLanguageChange(code)}
-            className={`px-3.5 py-1.5 rounded-full text-sm font-semibold transition shadow-sm ${
-              lang === code
-                ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-md scale-105'
-                : 'bg-white/90 text-indigo-900 border border-indigo-200 hover:bg-indigo-100'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
+           {/* Colorful Language Switcher (6 on top, 5 below) */}
+      <div className="flex flex-col items-center gap-2 mb-8">
+        {[Object.keys(translations).slice(0, 6), Object.keys(translations).slice(6)].map(
+          (rowCodes, rowIdx) => (
+            <div key={rowIdx} className="flex flex-wrap justify-center gap-2">
+              {rowCodes.map((code) => (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => handleLanguageChange(code)}
+                  className={`px-3.5 py-1.5 rounded-full text-sm font-semibold border transition shadow-sm ${
+                    lang === code
+                      ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white border-transparent scale-105'
+                      : 'bg-white/90 text-indigo-900 border-indigo-200 hover:bg-indigo-50'
+                  }`}
+                >
+                  {translations[code].langName}
+                </button>
+              ))}
+            </div>
+          )
+        )}
       </div>
+
 
            {/* Royal Hero Banner */}
       <header className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-purple-900 to-indigo-900 text-white p-8 sm:p-12 mb-10 shadow-2xl border border-amber-400/30 text-center">
