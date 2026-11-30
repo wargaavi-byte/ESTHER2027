@@ -320,6 +320,8 @@ const [formData, setFormData] = useState({
 
       <StrongerTogetherCard lang={lang} />
 
+      <EveryStepCountsCard lang={lang} />
+      
 <SocialShareBar lang={lang} />
    {/* Social Share Bar */}
   
