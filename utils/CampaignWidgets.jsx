@@ -195,6 +195,23 @@ export function StrongerTogetherCard({ lang = 'en' }) {
   const e = getEssays(lang);
   return <EssayCard data={e.unity} readMore={e.readMore} showLess={e.showLess} borderColor="border-rose-500" badgeBg="bg-rose-100" badgeText="text-rose-950" badgeBorder="border-rose-300" />;
 }
+
+export function EveryStepCountsCard({ lang = 'en' }) {
+  const e = getEssays(lang);
+  const data = e.everyStep || getEssays('en').everyStep;
+  return (
+    <EssayCard
+      data={data}
+      readMore={e.readMore}
+      showLess={e.showLess}
+      borderColor="border-emerald-600"
+      badgeBg="bg-emerald-100"
+      badgeText="text-emerald-950"
+      badgeBorder="border-emerald-300"
+    />
+  );
+}
+
 export function RoyalFrame({ children }) {
   return (
     <div className="min-h-screen bg-gradient-to-b from-indigo-950 via-purple-950 to-indigo-950 p-2.5 sm:p-5 md:p-7">
