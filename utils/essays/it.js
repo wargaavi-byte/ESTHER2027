@@ -124,5 +124,31 @@ meaning: "Le minacce esterne raramente distinguono tra laici e religiosi. Divisi
 ],
 bottomLineTitle: "In Sintesi:",
 bottomLine: "Achdut non ti chiede di cambiare chi sei né di fingere che non esistano disaccordi. Ci chiede solo di ricordare che, al di là delle etichette e delle differenze, siamo una famiglia."
-}
+},
+    everyStep: {
+    title: "Non È «Tutto o Niente»: Perché Ogni Singolo Passo Conta nella Torà",
+    hook: "Uno dei più grandi equivoci sull’ebraismo è pensare che sia una scelta binaria: o segui rigorosamente ogni singola tradizione, oppure non lo stai facendo «nel modo giusto». Per molti ebrei laici, questa mentalità del «tutto o niente» crea una barriera invisibile rispetto alla propria eredità.",
+    intro: "Eppure, guardando alla Torà stessa, vale esattamente l’opposto. L’ebraismo non è mai stato concepito come un esame di promozione o bocciatura, ma sull’idea che ogni azione significativa abbia valore proprio e un peso immenso:",
+    sections: [
+      {
+        heading: "1. Ogni Mitzvà Ha Valore Indipendente",
+        body: "Nella cultura moderna trattiamo spesso gli impegni come un interruttore acceso/spento. Nella Torà ogni mitzvà (la cui radice tzavta significa «connessione») è una scintilla autonoma. Accendere le candele di Shabbat il venerdì sera non perde significato perché il sabato guidi l’auto. Digiunare a Yom Kippur, celebrare un Seder di Pesach o dare tzedakà sono momenti completi di legame. Fare una cosa sola non è ipocrisia: è autenticità."
+      },
+      {
+        heading: "2. La Torà Celebra il Cammino, Non la Perfezione Immediata",
+        body: "Quando gli israeliti uscirono dall’Egitto, non raggiunsero il Monte Sinai in una notte. La Torà dedica capitoli alle loro 42 tappe nel deserto: avanzamenti, soste e crescita graduale. Allo stesso modo, da Mosè a re Davide, le nostre grandi figure erano profondamente umane e imperfette. La vita ebraica riguarda la direzione, non la perfezione."
+      },
+      {
+        heading: "3. L’Appartenenza Viene Prima del Fare",
+        body: "Nella Torà la tua appartenenza è incondizionata: fai parte della storia di famiglia semplicemente perché ci sei. Che tu viva la tua eredità una volta all’anno, ogni settimana o attraverso valori come Tikkun Olam e Chesed, il tuo posto a tavola è permanente."
+      },
+      {
+        heading: "4. «Un Po’ di Luce Scaccia Molta Oscurità»",
+        body: "L’antica filosofia ebraica insegna un principio semplice e potente: non si combatte il buio con un bastone, si accende semplicemente una luce. Anche una piccola fiamma respinge una stanza piena d’ombre. La Torà ti invita ad accogliere oggi quel frammento di saggezza o pratica etica che ti parla."
+      }
+    ],
+    bottomLineTitle: "In Sintesi:",
+    bottomLine: "L’ebraismo non è un pacchetto chiuso in cui rifiutare una parte significa allontanarsi dall’intera tavola. È un’eredità di 3.000 anni che ti appartiene. Prendi ciò che risuona in te, lascia da parte i sensi di colpa e rivendica la tua storia alle tue condizioni."
+  }
+
 };
