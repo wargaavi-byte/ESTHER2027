@@ -124,5 +124,31 @@ meaning: "Ameaças externas raramente distinguem entre seculares e religiosos. D
 ],
 bottomLineTitle: "Em Resumo:",
 bottomLine: "Achdut não exige que você mude quem você é nem finja que não temos discordâncias. Apenas pede que lembremos que, por baixo dos rótulos e diferenças, somos família."
-}
+},
+    everyStep: {
+    title: "Não É 'Tudo ou Nada': Por Que Cada Passo Conta na Torá",
+    hook: "Um dos maiores equívocos sobre o judaísmo é achar que se trata de uma escolha binária: ou você segue estritamente cada tradição, ou não está fazendo 'direito'. Para muitos judeus seculares, essa mentalidade de 'tudo ou nada' cria uma barreira invisível diante da própria herança.",
+    intro: "No entanto, ao olhar para a própria Torá, o oposto é verdadeiro. O judaísmo nunca foi desenhado como uma prova de aprovação ou reprovação, mas sobre a ideia de que cada ação significativa tem valor próprio e um peso imenso:",
+    sections: [
+      {
+        heading: "1. Cada Mitzvá Tem Valor Independente",
+        body: "Na cultura moderna costumamos tratar compromissos como um interruptor de liga/desliga. Na Torá, cada mitzvá (cuja raiz tzavta significa 'conexão') é uma faísca individual. Acender velas de Shabat na sexta-feira à noite não perde seu significado porque você dirige no sábado. Jejuar em Yom Kipur, celebrar um Sêder de Pessach ou dar tzedacá são momentos completos de conexão. Fazer uma coisa não é hipocrisia — é autenticidade."
+      },
+      {
+        heading: "2. A Torá Celebra a Jornada, Não a Perfeição Instantânea",
+        body: "Quando os israelitas saíram do Egito, não chegaram ao Monte Sinai da noite para o dia. A Torá detalha suas 42 paradas no deserto — avanços, pausas e amadurecimento gradual. Da mesma forma, de Moisés ao rei Davi, nossas maiores figuras eram profundamente humanas e imperfeitas. A vida judaica é sobre direção, não perfeição."
+      },
+      {
+        heading: "3. O Pertencimento Vem Antes do Fazer",
+        body: "Na Torá, seu pertencimento é incondicional: você faz parte da história da família simplesmente por estar aqui. Seja se conectando uma vez por ano, toda semana ou por meio de valores como Tikun Olam (reparar o mundo) e Chessed (bondade), seu lugar à mesa é permanente."
+      },
+      {
+        heading: "4. 'Um Pouco de Luz Dissipa Muita Escuridão'",
+        body: "A filosofia judaica ensina um princípio simples e poderoso: não se combate a escuridão com um bastão, apenas se acende uma luz. Mesmo uma pequena chama afasta as sombras. A Torá convida você a acolher hoje o pedaço de sabedoria ou prática ética que ressoa com você."
+      }
+    ],
+    bottomLineTitle: "Em Resumo:",
+    bottomLine: "O judaísmo não é um pacote fechado onde rejeitar uma parte significa abandonar toda a mesa. É uma herança de 3.000 anos que pertence a você. Pegue o que faz sentido, deixe a culpa para trás e reivindique seu legado nos seus próprios termos."
+  }
+
 };
