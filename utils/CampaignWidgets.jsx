@@ -117,6 +117,7 @@ export function SocialShareBar({ lang = 'en' }) {
 
 function EssayCard({ data, readMore, showLess, borderColor, badgeBg, badgeText, badgeBorder }) {
   const [expanded, setExpanded] = useState(false);
+  if (!data) return null;
 
   return (
     <section className={`max-w-2xl mx-auto bg-white/95 backdrop-blur border-t-4 ${borderColor} rounded-2xl p-6 sm:p-8 mb-8 shadow-md`}>
@@ -134,7 +135,7 @@ function EssayCard({ data, readMore, showLess, borderColor, badgeBg, badgeText, 
           <>
             <p className="font-medium text-indigo-950">{data.intro}</p>
 
-            {data.sections.map((sec) => (
+            {(data.sections || []).map((sec) => (
               <div key={sec.heading} className="pt-2">
                 <h3 className="text-lg font-bold text-indigo-900 mb-1">{sec.heading}</h3>
                 {sec.paragraphs &&
