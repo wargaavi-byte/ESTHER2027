@@ -222,15 +222,33 @@ const [formData, setFormData] = useState({
           </div>
         ))}
       </div>
-               {/* Unity Call-to-Action Banner */}
-      <div className="max-w-5xl mx-auto mb-10 px-6 sm:px-12 py-10 sm:py-14 min-h-[160px] sm:min-h-[210px] rounded-3xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-4 border-amber-500 shadow-2xl text-center flex flex-col items-center justify-center">
+                     {/* Unity Call-to-Action Banner */}
+      <div className="max-w-5xl mx-auto mb-10 px-6 sm:px-10 py-10 sm:py-14 min-h-[160px] sm:min-h-[210px] rounded-3xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-4 border-amber-500 shadow-2xl flex items-center justify-between gap-4 sm:gap-8">
+        {/* Left Medallion (Vertically Centered) */}
+        <div
+          aria-hidden="true"
+          className="shrink-0 w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-indigo-950 text-amber-300 border-2 border-amber-500 shadow-md flex items-center justify-center text-2xl sm:text-3xl select-none"
+        >
+          ♛
+        </div>
+
+        {/* Centered Headline Text */}
         <p
           style={{ fontFamily: 'var(--font-cinzel), serif' }}
-          className="text-3xl sm:text-5xl font-black tracking-wide leading-tight text-indigo-950 drop-shadow-sm"
+          className="flex-1 text-center text-2xl sm:text-4xl md:text-5xl font-black tracking-wide leading-tight text-indigo-950 drop-shadow-sm"
         >
-          ✨ {t.unityBanner || 'Now is the Time for the Jewish People to Unite!'} ✨
+          {t.unityBanner || 'Now is the Time for the Jewish People to Unite!'}
         </p>
+
+        {/* Right Medallion (Vertically Centered) */}
+        <div
+          aria-hidden="true"
+          className="shrink-0 w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-indigo-950 text-amber-300 border-2 border-amber-500 shadow-md flex items-center justify-center text-2xl sm:text-3xl select-none"
+        >
+          ♛
+        </div>
       </div>
+
 
 
            {/* Royal Hero Banner */}
