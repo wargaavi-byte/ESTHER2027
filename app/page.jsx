@@ -450,15 +450,26 @@ const [formData, setFormData] = useState({
           </select>
         </div>
 
-        <div>
+            <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.videoLabel}</label>
+          <div className="mb-2.5 p-3 rounded-xl bg-amber-50/90 border border-amber-300 text-indigo-950 text-sm italic">
+            🎬 &ldquo;My name is{' '}
+            <span className="font-bold not-italic text-indigo-900">
+              {formData.firstName.trim() || '(first name)'}
+            </span>{' '}
+            <span className="font-bold not-italic text-indigo-900">
+              {formData.lastName.trim() || '(last name)'}
+            </span>{' '}
+            and I am proud to be Jewish. Am Yisrael Chai!&rdquo;
+          </div>
           <input
             type="file"
             accept="video/*"
-            onChange={handleVideoChange}
-            className="w-full border border-dashed border-indigo-300 bg-indigo-50/40 p-2.5 rounded-xl file:mr-4 file:py-1.5 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-indigo-600 file:text-white hover:file:bg-indigo-700"
+            onChange={(e) => setVideoFile(e.target.files?.[0] || null)}
+            className="w-full border border-indigo-200 p-2 rounded-xl bg-indigo-50/40"
           />
         </div>
+
 
                <button
           type="submit"
