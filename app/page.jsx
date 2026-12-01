@@ -222,17 +222,15 @@ const [formData, setFormData] = useState({
           </div>
         ))}
       </div>
-      {/* Unity Call-to-Action Banner */}
-      <div className="max-w-3xl mx-auto mb-6 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-2 border-amber-500/80 shadow-md text-center">
+          {/* Unity Call-to-Action Banner */}
+      <div className="max-w-4xl mx-auto mb-8 px-6 py-6 sm:py-8 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-2 border-amber-500 shadow-lg text-center flex items-center justify-center">
         <p
           style={{ fontFamily: 'var(--font-cinzel), serif' }}
-          className="text-base sm:text-xl font-extrabold tracking-wide text-indigo-950"
+          className="text-xl sm:text-3xl font-black tracking-wide leading-snug text-indigo-950"
         >
           ✨ {t.unityBanner || 'Now is the Time for the Jewish People to Unite!'} ✨
         </p>
       </div>
-
-
 
            {/* Royal Hero Banner */}
       <header className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-950 via-purple-900 to-indigo-900 text-white p-8 sm:p-12 mb-10 shadow-2xl border border-amber-400/30 text-center">
