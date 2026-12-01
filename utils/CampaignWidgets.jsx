@@ -197,7 +197,7 @@ export function StrongerTogetherCard({ lang = 'en' }) {
   return <EssayCard data={e.unity} readMore={e.readMore} showLess={e.showLess} borderColor="border-rose-500" badgeBg="bg-rose-100" badgeText="text-rose-950" badgeBorder="border-rose-300" />;
 }
 
-export function EveryStepCountsCard({ lang = 'en' }) {
+export function EveryStepCountsCard({ lang = 'en' })
   const e = getEssays(lang);
   const data = e.everyStep || getEssays('en').everyStep;
   return (
