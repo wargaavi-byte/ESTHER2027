@@ -222,6 +222,15 @@ const [formData, setFormData] = useState({
           </div>
         ))}
       </div>
+      {/* Unity Call-to-Action Banner */}
+      <div className="max-w-3xl mx-auto mb-6 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-2 border-amber-500/80 shadow-md text-center">
+        <p
+          style={{ fontFamily: 'var(--font-cinzel), serif' }}
+          className="text-base sm:text-xl font-extrabold tracking-wide text-indigo-950"
+        >
+          ✨ {t.unityBanner || 'Now is the Time for the Jewish People to Unite!'} ✨
+        </p>
+      </div>
 
 
 
