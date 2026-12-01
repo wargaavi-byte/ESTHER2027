@@ -480,10 +480,7 @@ const [formData, setFormData] = useState({
           {status.loading ? '...' : t.submitBtn}
         </button>
 
-        <p className="text-xs text-center text-indigo-800/80 pt-1">
-          {t.privacyNote}
-        </p>
-               <p className="text-xs text-center text-indigo-800/80 pt-1">
+       <p className="text-xs text-center text-indigo-800/80 pt-1">
           {t.privacyNote || '🔒 For your privacy, only your first name and last initial will appear publicly.'}
         </p>
 
