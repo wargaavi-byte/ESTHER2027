@@ -453,15 +453,16 @@ const [formData, setFormData] = useState({
             <div>
           <label className="block font-semibold text-indigo-950 mb-1">{t.videoLabel}</label>
           <div className="mb-2.5 p-3 rounded-xl bg-amber-50/90 border border-amber-300 text-indigo-950 text-sm italic">
-            🎬 &ldquo;My name is{' '}
+            🎬 &ldquo;{t.videoScriptPrefix || 'My name is'}{' '}
             <span className="font-bold not-italic text-indigo-900">
-              {formData.firstName.trim() || '(first name)'}
+              {formData.firstName.trim() || t.firstNamePlaceholder || '(first name)'}
             </span>{' '}
             <span className="font-bold not-italic text-indigo-900">
-              {formData.lastName.trim() || '(last name)'}
+              {formData.lastName.trim() || t.lastNamePlaceholder || '(last name)'}
             </span>{' '}
-            and I am proud to be Jewish. Am Yisrael Chai!&rdquo;
+            {t.videoScriptSuffix || 'and I am proud to be Jewish. Am Yisrael Chai!'}&rdquo;
           </div>
+
           <input
             type="file"
             accept="video/*"
