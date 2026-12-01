@@ -4,7 +4,16 @@ import { useState, useEffect } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import { getFastOfEsther2027 } from '../utils/getFastTimes';
 import { translations } from '../utils/translations';
-import { ManualCitySelector, SocialShareBar, HiddenBlueprintCard, ProudToBeJewishCard, WhyFastCard, StrongerTogetherCard } from '../utils/CampaignWidgets';
+import {
+  ManualCitySelector,
+  SocialShareBar,
+  HiddenBlueprintCard,
+  ProudToBeJewishCard,
+  WhyFastCard,
+  StrongerTogetherCard,
+  EveryStepCountsCard,
+} from '../utils/CampaignWidgets';
+
 import { FEATURED_COUNTRIES, COUNTRIES, CITIES_BY_COUNTRY } from '../utils/countries';
 const LANGUAGE_BUTTONS = [
   { code: 'en', label: 'English' },
