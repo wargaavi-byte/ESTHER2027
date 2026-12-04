@@ -222,6 +222,17 @@ const [formData, setFormData] = useState({
           </div>
         ))}
       </div>
+            {/* Esther 4:14 Verse Callout */}
+      <div className="max-w-4xl mx-auto mb-6 px-4 text-center">
+        <p
+          style={{ fontFamily: 'var(--font-cormorant), serif' }}
+          className="text-xl sm:text-2xl md:text-3xl italic font-semibold text-indigo-950 leading-relaxed"
+        >
+          {t.megillahVerse ||
+            '“And who knows whether it was just for such a time as this that you attained royal position!” — Esther 4:14'}
+        </p>
+      </div>
+
                      {/* Unity Call-to-Action Banner */}
       <div className="max-w-5xl mx-auto mb-10 px-6 sm:px-10 py-10 sm:py-14 min-h-[160px] sm:min-h-[210px] rounded-3xl bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-4 border-amber-500 shadow-2xl flex items-center justify-between gap-4 sm:gap-8">
         {/* Left Medallion (Vertically Centered) */}
