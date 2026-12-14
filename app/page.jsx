@@ -1,5 +1,5 @@
 'use client';
-
+import Image from 'next/image';
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { createClient } from '@supabase/supabase-js';
@@ -201,19 +201,20 @@ export default function FastOfEstherApp() {
 
   return (
     <main dir={t.dir} className="max-w-4xl mx-auto p-6 font-sans">
-      {/* Top Esther Sketch - Homepage Only */}
-      <div className="flex justify-center mb-6">
-        <div className="p-2 rounded-2xl bg-gradient-to-b from-amber-300 via-yellow-200 to-amber-400 border-2 border-amber-500 shadow-xl">
-          <Image
-            src="/esther-sketch.png"
-            alt="Her Name Was Esther sketch"
-            width={240}
-            height={240}
-            priority
-            className="rounded-xl object-contain"
-          />
-        </div>
-      </div>
+   {/* Top Esther Sketch - Homepage Only */}
+<div className="flex justify-center mb-6">
+  <div className="p-2 rounded-2xl bg-gradient-to-b from-amber-300 via-yellow-200 to-amber-400 border-2 border-amber-500 shadow-xl">
+    <Image
+      src="/esther-sketch.png"
+      alt="Her Name Was Esther sketch"
+      width={240}
+      height={240}
+      priority
+      className="rounded-xl object-contain"
+    />
+  </div>
+</div>
+
 
       {/* Royal Language Switcher (6 on top, 5 below) */}
       <div className="flex flex-col items-center gap-3 mb-8">
