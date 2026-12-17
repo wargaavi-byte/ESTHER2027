@@ -231,7 +231,7 @@ const [formData, setFormData] = useState({
 {/* Esther Illustration */}
 <div className="flex justify-center my-6">
   <img
-    src="/esther-sketch.png"
+    src="/esther-hero.jpg.jpg"
     alt="Illustration of Queen Esther"
     className="w-48 sm:w-64 h-auto rounded-2xl border-2 border-amber-400 shadow-lg object-contain"
   />
