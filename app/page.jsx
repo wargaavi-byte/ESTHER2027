@@ -370,9 +370,7 @@ const [formData, setFormData] = useState({
           </div>
         ) : (
       <p className="text-sm text-amber-900">Select your city below to view your March 22, 2027 fast times:</p>
-  <p className="mt-3 text-base sm:text-lg font-semibold text-indigo-900">
-  {t.fastEncouragement ||
-    'Whether you fast for 1 hour or more, make yourself a part of the Jewish People!'}
+   
 </p>
 
      )}
