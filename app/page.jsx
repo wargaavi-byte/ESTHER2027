@@ -222,6 +222,21 @@ const [formData, setFormData] = useState({
           </div>
         ))}
       </div>
+
+      {/* Language Switcher Buttons */}
+<div className="flex justify-center gap-2 mb-6">
+  {/* ...your existing language buttons... */}
+</div>
+
+{/* Esther Illustration */}
+<div className="flex justify-center my-6">
+  <img
+    src="/esther-sketch.png"
+    alt="Illustration of Queen Esther"
+    className="w-48 sm:w-64 h-auto rounded-2xl border-2 border-amber-400 shadow-lg object-contain"
+  />
+</div>
+
                {/* Esther 4:14 Verse Callout */}
       <div className="max-w-5xl mx-auto my-8 px-4 sm:px-8 text-center">
         <p
